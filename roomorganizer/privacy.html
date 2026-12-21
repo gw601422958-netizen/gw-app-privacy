@@ -41,35 +41,35 @@
     <!-- 中文 -->
     <div class="lang-zh">
         <h1>隐私政策</h1>
-        <p class="date">最后更新日期：2026年11月23日</p>
-        <p>物品管家（RoomOrganizer，以下简称"本应用"）尊重并保护用户的隐私。本隐私政策说明本应用如何收集、使用、存储和保护您的信息。</p>
+        <p class="date">最后更新日期：2026年12月16日</p>
+        <p>物品管家（Item Keeper，以下简称“本应用”）尊重并保护用户隐私。本政策说明物品数据如何在设备和 iCloud 中保存与同步。</p>
 
         <h2>一、信息收集与使用</h2>
-        <p>本应用<strong>不收集</strong>任何能够识别您身份的个人信息。您输入的所有内容仅用于帮助您整理物品，具体包括：</p>
+        <p>本应用处理您主动输入的内容，以便整理和查找物品，包括：</p>
         <ul>
-            <li>您主动输入的居所、房间、容器、物品名称、数量与备注</li>
-            <li>您在应用内设置的偏好配置（通过 iOS UserDefaults 本地存储）</li>
+            <li>居所、房间、容器与物品的名称、类型、数量、图标、描述、备注及层级关系</li>
+            <li>语言偏好及同步所需的本机状态</li>
         </ul>
 
         <h2>二、数据存储</h2>
-        <p>您输入的所有数据均存储在您设备本地的 SQLite 数据库中，不会上传至任何服务器或云端。本应用不要求创建账户或登录，也没有网络访问权限。</p>
+        <p>物品数据保存在设备本地的 SQLite 数据库中。若设备登录 iCloud，本应用会通过 Apple CloudKit 将物品数据同步到您 iCloud 账户的私有数据库，以便同一账户下的设备访问。同步需要网络连接；离线时数据仍可在本机使用，重新联网后继续同步。未登录 iCloud 时，数据只保存在本机及您启用的系统备份中。</p>
 
         <h2>三、数据共享</h2>
-        <p>本应用<strong>不共享</strong>任何用户数据。由于所有数据均存储在本地设备上，本应用没有能力将您的数据分享给任何第三方。</p>
+        <p>本应用不会出售物品数据，也不将其用于广告或分析。同步数据存储在您 iCloud 账户的 CloudKit 私有数据库中；本应用没有向其他用户共享物品库的功能。Apple 依据其服务条款处理 iCloud 数据。</p>
 
         <h2>四、第三方服务</h2>
-        <p>本应用使用以下开源库，它们均为本地库，不会收集或传输任何用户数据：</p>
+        <p>本应用使用 SQLite.swift 在本机管理数据库，并使用 Apple CloudKit 提供 iCloud 同步。本应用不包含第三方分析、广告或追踪 SDK。</p>
         <ul>
             <li>SQLite.swift — 本地数据库存储</li>
-            <li>SnapKit — 界面布局</li>
+            <li>Apple CloudKit — iCloud 同步</li>
         </ul>
-        <p>本应用<strong>不包含</strong>任何第三方分析、广告或追踪 SDK，也不请求相机、相册、位置、通讯录、通知等系统权限。</p>
+        <p>为及时获取其他设备的修改，本应用可能使用系统的后台远程通知；不会发送营销通知。</p>
 
         <h2>五、儿童隐私</h2>
         <p>本应用不面向 13 岁以下儿童，不会有意收集儿童的个人信息。</p>
 
         <h2>六、用户权利</h2>
-        <p>您有权随时删除应用来清除所有本地存储的数据。卸载应用后，本应用存储的所有数据将一并删除。</p>
+        <p>您可以通过应用删除物品。卸载应用会移除本机数据，但不会自动删除 iCloud 私有数据库中的同步副本。您可以在设备的 iCloud 储存空间设置中管理或删除应用的 iCloud 数据；如需协助，请通过下方方式联系我们。</p>
 
         <h2>七、政策变更</h2>
         <p>我们可能会不时更新本隐私政策。如有重大变更，我们会在应用更新时通知您。</p>
@@ -86,35 +86,35 @@
     <!-- English -->
     <div class="lang-en">
         <h1>Privacy Policy</h1>
-        <p class="date">Last updated: November 23, 2026</p>
-        <p>RoomOrganizer ("the App") respects and protects user privacy. This Privacy Policy explains how the App collects, uses, stores, and protects your information.</p>
+        <p class="date">Last updated: December 16, 2026</p>
+        <p>Item Keeper ("the App") respects your privacy. This policy explains how item data is stored and synced on your devices and in iCloud.</p>
 
         <h2>1. Information Collection and Use</h2>
-        <p>The App <strong>does not collect</strong> any personally identifiable information. Everything you enter is used solely to help you organize your belongings:</p>
+        <p>The App processes information you enter to organize and find your belongings, including:</p>
         <ul>
-            <li>Homes, rooms, containers, and item names, quantities, and notes that you enter voluntarily</li>
-            <li>Your in-app preferences, stored locally via iOS UserDefaults</li>
+            <li>Names, types, quantities, icons, descriptions, notes, and relationships for homes, rooms, containers, and items</li>
+            <li>Language preferences and local state needed for syncing</li>
         </ul>
 
         <h2>2. Data Storage</h2>
-        <p>All data you enter is stored in a local SQLite database on your device. Nothing is uploaded to any server or cloud. The App does not require an account or sign-in and has no network access.</p>
+        <p>Item data is stored in a local SQLite database. If you sign in to iCloud, the App syncs item data through Apple CloudKit to the private database in your iCloud account so your devices using that account can access it. Sync requires a network connection; your local data remains available offline and sync resumes when connectivity returns. Without iCloud sign-in, data remains on your device and in any system backup you enable.</p>
 
         <h2>3. Data Sharing</h2>
-        <p>The App <strong>does not share</strong> any user data. Since all data is stored locally on your device, the App has no ability to share your data with any third party.</p>
+        <p>The App does not sell item data or use it for advertising or analytics. Synced data is stored in your CloudKit private database. The App does not offer sharing your item library with other users. Apple handles iCloud data under its service terms.</p>
 
         <h2>4. Third-Party Services</h2>
-        <p>The App uses the following open-source libraries. They are local-only and do not collect or transmit any user data:</p>
+        <p>The App uses SQLite.swift for local database storage and Apple CloudKit for iCloud sync. It does not include third-party analytics, advertising, or tracking SDKs.</p>
         <ul>
             <li>SQLite.swift — local database storage</li>
-            <li>SnapKit — UI layout</li>
+            <li>Apple CloudKit — iCloud sync</li>
         </ul>
-        <p>The App <strong>does not include</strong> any third-party analytics, advertising, or tracking SDKs, and does not request camera, photo library, location, contacts, or notification permissions.</p>
+        <p>The App may use background remote notifications to receive changes made on your other devices. It does not send marketing notifications.</p>
 
         <h2>5. Children's Privacy</h2>
         <p>The App is not intended for children under 13. The App does not knowingly collect personal information from children.</p>
 
         <h2>6. Your Rights</h2>
-        <p>You can remove all locally stored data at any time by deleting the App. Uninstalling the App permanently removes all data it has stored.</p>
+        <p>You can delete items in the App. Uninstalling the App removes local data but does not automatically remove its synced copy from your iCloud private database. You can manage or delete the App's iCloud data in your device's iCloud storage settings. Contact us below if you need help.</p>
 
         <h2>7. Policy Changes</h2>
         <p>We may update this Privacy Policy from time to time. We will notify you of significant changes through app updates.</p>
